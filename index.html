@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Auto škola Dule - vozačka dozvola u Kruševcu i Varvarinu</title>
+  <meta name="description" content="Ocena 4.9 na Google-u i preko 80% polaznika na preporuku. 8 kategorija, 12 vozila, dve lokacije, online predavanja i biranje instruktora, vozila i termina.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="stil.css">
+  <script>
+    /* Tamna tema je podrazumevana; ako je posetilac ranije izabrao svetlu, postavi je pre iscrtavanja. */
+    (function () {
+      try {
+        if (localStorage.getItem('tema') === 'svetla') {
+          document.documentElement.setAttribute('data-tema', 'svetla');
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header>
+    <nav class="nav">
+      <a class="logo" href="index.html" aria-label="Auto škola Dule, početna">
+        <img src="slike/logo.png" alt="Auto škola Dule">
+      </a>
+      <div class="nav-links" id="glavni-meni">
+        <a href="index.html" aria-current="page">Početna</a>
+        <a href="index.html#o-nama">O nama</a>
+        <a href="index.html#kategorije">Kategorije</a>
+        <a href="tim.html">Naš tim</a>
+        <a href="cenovnik.html">Cenovnik</a>
+        <a href="upis.html">Upis</a>
+        <a href="kontakt.html">Kontakt</a>
+      </div>
+      <div class="nav-desno">
+        <button class="meni-dugme" type="button" aria-label="Otvori meni" aria-expanded="false" aria-controls="glavni-meni">
+          <svg class="ikona-crtice" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+          <svg class="ikona-x" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18"/>
+          </svg>
+        </button>
+        <button class="tema-dugme" type="button" aria-label="Uključi svetlu temu" aria-pressed="false">
+          <svg class="ikona-sunce" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>
+          </svg>
+          <svg class="ikona-mesec" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>
+          </svg>
+        </button>
+        <a class="btn btn-sm" href="kontakt.html">Kontaktiraj nas</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="stage">
+
+      <div class="hero-center">
+        <p class="eyebrow">Kruševac i Varvarin</p>
+        <h1>Tvoj put do vozačke dozvole počinje ovde.</h1>
+        <p class="lead">
+          Biraš instruktora, vozilo i termine obuke, a predavanja gledaš od kuće koliko god puta ti treba.
+          Preko 80% polaznika dođe kod nas na preporuku.
+        </p>
+        <a class="btn" href="upis.html">Rezerviši mesto u grupi</a>
+        <span class="btn-note">Prijava traje dva minuta. Zovemo te isti dan.</span>
+      </div>
+
+      <div class="floats" aria-hidden="true">
+        <div class="float f1">
+          <img src="slike/ucionica-polaznici.jpg" alt="" loading="lazy">
+        </div>
+        <div class="float float-note f2">
+          <div class="n">4.9</div>
+          <div class="t">prosečna ocena na Google-u</div>
+        </div>
+        <div class="float f3">
+          <img src="slike/moped-poligon.jpg" alt="" loading="lazy">
+        </div>
+        <div class="float f4">
+          <img src="slike/vozila-zalazak.jpg" alt="" loading="lazy">
+        </div>
+        <div class="float float-note f5">
+          <div class="n">12</div>
+          <div class="t">vozila i 8 kategorija na jednom mestu</div>
+        </div>
+        <div class="float f6">
+          <img src="slike/tim-vozila-plavi.jpg" alt="" loading="lazy">
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- traka sa osnovnim podacima -->
+  <div class="hero-bar">
+    <div class="wrap">
+      <div class="stavka">
+        <span class="broj">8</span>
+        <span class="opis">kategorija</span>
+      </div>
+      <div class="stavka">
+        <span class="broj">2</span>
+        <span class="opis">lokacije</span>
+      </div>
+      <div class="stavka">
+        <span class="broj">12</span>
+        <span class="opis">vozila</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ O NAMA ============ -->
+  <section id="o-nama">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <p class="eyebrow">O nama</p>
+          <h2>Auto škola Dule, Kruševac i Varvarin</h2>
+          <p>
+            Radimo na dve lokacije, u Kruševcu u Slobodana Jovanovića 6 i u Varvarinu u Slobode 94.
+            Ista škola, isti tim, iste cene.
+          </p>
+          <p>
+            U timu nas je osam: instruktori, dva predavača i tri ispitivača. Vozni park ima 12 vozila,
+            od mopeda i motora do kamiona sa prikolicom, pa svih osam kategorija radiš na jednom mestu.
+          </p>
+          <p>
+            Statistika govori da smo u vrhu najuspešnijih auto škola u Rasinskom okrugu.
+            Preko 80% kandidata upiše se na preporuku nekog ko je već položio kod nas.
+          </p>
+          <p class="muted">
+            Nama nije dovoljno da položiš. Cilj je da postaneš vozač koji neće ugroziti
+            ni sebe ni druge na putu.
+          </p>
+          <a class="btn btn-ghost" href="tim.html">Upoznaj naš tim</a>
+        </div>
+        <div class="kolaz">
+          <span class="kolaz-okvir" aria-hidden="true"></span>
+          <div class="kolaz-glavna photo">
+            <img src="slike/tim-vozila-beli.jpg" alt="Tim auto škole Dule sa svim vozilima" loading="lazy">
+          </div>
+          <div class="kolaz-mala photo">
+            <img src="slike/ucionica-polaznici.jpg" alt="Polaznici na teorijskoj nastavi" loading="lazy">
+          </div>
+          <div class="kolaz-plocica">
+            <span class="n">4.9</span>
+            <span class="t">ocena na Google-u,<br>iz 268 recenzija</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-3" style="margin-top:72px">
+        <div class="card">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/>
+          </svg>
+          <h3 style="margin-top:20px">Biraš instruktora</h3>
+          <p>Osam ljudi u timu, svaki sa svojim stilom rada. Ako ti sa nekim ne ide, menjaš ga.</p>
+        </div>
+        <div class="card">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 13l1.8-5.2A2 2 0 0 1 6.7 6.5h10.6a2 2 0 0 1 1.9 1.3L21 13"/><path d="M3 13h18v4H3z"/><circle cx="7" cy="17" r="1.6"/><circle cx="17" cy="17" r="1.6"/>
+          </svg>
+          <h3 style="margin-top:20px">Biraš vozilo</h3>
+          <p>Iz 12 vozila uzimaš ono u kom se osećaš sigurno i u njemu ostaješ do ispita.</p>
+        </div>
+        <div class="card">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="17" rx="2"/><path d="M8 2v4M16 2v4M3 10h18"/>
+          </svg>
+          <h3 style="margin-top:20px">Biraš termine</h3>
+          <p>Kažeš nam kad si slobodan i dobijaš instruktora koji tada vozi. Rano ujutru ili uveče.</p>
+        </div>
+        <div class="card">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/>
+          </svg>
+          <h3 style="margin-top:20px">Predavanja i od kuće</h3>
+          <p>Sva predavanja slušaš i gledaš online, onoliko puta koliko ti treba da ti sedne.</p>
+        </div>
+        <div class="card">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3l8 4v5c0 4.5-3.2 7.8-8 9-4.8-1.2-8-4.5-8-9V7z"/><path d="M9 12l2 2 4-4"/>
+          </svg>
+          <h3 style="margin-top:20px">Ispitivači u timu</h3>
+          <p>Tri ispitivača rade kod nas, pa tačno znaš šta te čeka na ispitu pre nego što izađeš.</p>
+        </div>
+        <div class="card">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 20V8M12 8l-4 3M12 8l4 3"/><circle cx="12" cy="4" r="2"/>
+          </svg>
+          <h3 style="margin-top:20px">Kondicioni časovi</h3>
+          <p>Imaš dozvolu, a ne voziš. Uzimaš samo onoliko časova koliko ti treba da se vratiš za volan.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ KATEGORIJE ============ -->
+  <section id="kategorije">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Kategorije</p>
+        <h2>Osam kategorija, jedna škola</h2>
+        <p>Od mopeda do šlepera. Ako dodaješ kategoriju, ne kreneš od nule ni u obuci ni u ceni.</p>
+      </div>
+
+      <div class="split" style="align-items:flex-start">
+        <ul class="cat-list">
+          <li>
+            <span class="oznaka">AM</span>
+            <span><strong>Moped</strong> Upisuješ se sa 15 godina, vožnja do 45 km na sat.</span>
+          </li>
+          <li>
+            <span class="oznaka">A1</span>
+            <span><strong>Motocikl do 125 ccm</strong> Prvi korak ka većim motorima, od 16 godina.</span>
+          </li>
+          <li>
+            <span class="oznaka">A2</span>
+            <span><strong>Motocikl do 35 kW</strong> Za one koji već imaju A1 ili kreću od nule sa 18.</span>
+          </li>
+          <li>
+            <span class="oznaka">A</span>
+            <span><strong>Motocikl bez ograničenja</strong> Snaga motora preko 15 kW i teški tricikli.</span>
+          </li>
+        </ul>
+        <ul class="cat-list">
+          <li>
+            <span class="oznaka">B</span>
+            <span><strong>Putnički automobil</strong> Najtraženija kategorija, obuka u modernim vozilima.</span>
+          </li>
+          <li>
+            <span class="oznaka">BE</span>
+            <span><strong>Automobil sa prikolicom</strong> Za prikolicu težu od one koju pokriva B.</span>
+          </li>
+          <li>
+            <span class="oznaka">C</span>
+            <span><strong>Kamion</strong> Upis sa 20 godina, praktični ispit sa navršenom 21.</span>
+          </li>
+          <li>
+            <span class="oznaka">CE</span>
+            <span><strong>Kamion sa prikolicom</strong> Šleper, korak koji otvara posao u transportu.</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="cats" style="margin-top:48px">
+        <div class="cat">AM</div>
+        <div class="cat">A1</div>
+        <div class="cat">A2</div>
+        <div class="cat">A</div>
+        <div class="cat">B</div>
+        <div class="cat">BE</div>
+        <div class="cat">C</div>
+        <div class="cat">CE</div>
+      </div>
+
+      <p style="margin-top:40px">
+        <a class="btn" href="cenovnik.html">Pogledaj cene po kategorijama</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ SLIKE ============ -->
+  <section id="slike">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Slike</p>
+        <h2>Ovako to izgleda kod nas</h2>
+        <p>Učionica, vozni park i ljudi sa kojima ćeš raditi.</p>
+      </div>
+
+      <div class="galerija">
+        <div class="photo wide">
+          <img src="slike/vozni-park.jpg" alt="Vozni park auto škole Dule: automobili, motori i kamion sa prikolicom" loading="lazy">
+        </div>
+        <div class="photo">
+          <img src="slike/ucionica-polaznici.jpg" alt="Polaznici na teorijskoj nastavi" loading="lazy">
+        </div>
+        <div class="photo">
+          <img src="slike/kacige.jpg" alt="Kacige za obuku na motociklima" loading="lazy">
+        </div>
+        <div class="photo">
+          <img src="slike/ucionica-prazna.jpg" alt="Učionica sa računarima za teorijsku nastavu" loading="lazy">
+        </div>
+        <div class="photo wide">
+          <img src="slike/motori-zalazak.jpg" alt="Polaznice na motorima auto škole Dule" loading="lazy">
+        </div>
+        <div class="photo">
+          <img src="slike/moped-poligon.jpg" alt="Polaznik na poligonu sa mopedom" loading="lazy">
+        </div>
+        <div class="photo wide">
+          <img src="slike/tim-vozila-plavi.jpg" alt="Tim auto škole Dule ispred voznog parka" loading="lazy">
+        </div>
+        <div class="photo wide">
+          <img src="slike/vozila-zalazak.jpg" alt="Vozila auto škole Dule u zalazak sunca" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RECENZIJE ============ -->
+  <section id="recenzije">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Recenzije</p>
+        <h2>Šta pišu oni koji su položili</h2>
+
+        <div class="ocena">
+          <div class="broj">4.9</div>
+          <div>
+            <div class="stars" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="var(--accent)"><path d="M12 2l3 6.5 7 .9-5 4.8 1.2 7L12 17.8 5.8 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="var(--accent)"><path d="M12 2l3 6.5 7 .9-5 4.8 1.2 7L12 17.8 5.8 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="var(--accent)"><path d="M12 2l3 6.5 7 .9-5 4.8 1.2 7L12 17.8 5.8 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="var(--accent)"><path d="M12 2l3 6.5 7 .9-5 4.8 1.2 7L12 17.8 5.8 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="var(--accent)"><path d="M12 2l3 6.5 7 .9-5 4.8 1.2 7L12 17.8 5.8 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+            </div>
+            <p class="muted" style="margin:6px 0 0;font-size:16px">
+              Prosek ocena na Google-u, iz više od 268 recenzija.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="recenzije">
+        <div class="recenzija">
+          <div class="stars" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="var(--accent)"><path d="M12 2l3 6.5 7 .9-5 4.8 1.2 7L12 17.8 5.8 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="var(--accent)"><path d="M12 2l3 6.5 7 .9-5 4.8 1.2 7L12 17.8 5.8 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="var(--accent)"><path d="M12 2l3 6.5 7 .9-5 4.8 1.2 7L12 17.8 5.8 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="var(--accent)"><path d="M12 2l3 6.5 7 .9-5 4.8 1.2 7L12 17.8 5.8 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="var(--accent)"><path d="M12 2l3 6.5 7 .9-5 4.8 1.2 7L12 17.8 5.8 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+          </div>
+          <blockquote>
+            Najbolja auto škola. Predavačica Marijana je puna razumevanja, podrške i strpljenja,
+            a atmosfera na časovima je veoma prijatna. Sve pohvale.
+          </blockquote>
+          <cite>Nikolina Dimitrijević</cite>
+        </div>
+
+        <div class="recenzija">
+          <div class="stars" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="var(--accent)"><path d="M12 2l3 6.5 7 .9-5 4.8 1.2 7L12 17.8 5.8 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="var(--accent)"><path d="M12 2l3 6.5 7 .9-5 4.8 1.2 7L12 17.8 5.8 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="var(--accent)"><path d="M12 2l3 6.5 7 .9-5 4.8 1.2 7L12 17.8 5.8 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="var(--accent)"><path d="M12 2l3 6.5 7 .9-5 4.8 1.2 7L12 17.8 5.8 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="var(--accent)"><path d="M12 2l3 6.5 7 .9-5 4.8 1.2 7L12 17.8 5.8 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+          </div>
+          <blockquote>
+            Jako pozitivno iskustvo i svaka pohvala i preporuka za školu. Posebno preporuka za moju
+            instruktorku Katarinu koja je jako opuštena, profesionalna i najviše od svega strpljiva.
+          </blockquote>
+          <cite>Milan Stojanović</cite>
+        </div>
+
+        <div class="recenzija">
+          <div class="stars" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="var(--accent)"><path d="M12 2l3 6.5 7 .9-5 4.8 1.2 7L12 17.8 5.8 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="var(--accent)"><path d="M12 2l3 6.5 7 .9-5 4.8 1.2 7L12 17.8 5.8 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="var(--accent)"><path d="M12 2l3 6.5 7 .9-5 4.8 1.2 7L12 17.8 5.8 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="var(--accent)"><path d="M12 2l3 6.5 7 .9-5 4.8 1.2 7L12 17.8 5.8 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="var(--accent)"><path d="M12 2l3 6.5 7 .9-5 4.8 1.2 7L12 17.8 5.8 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+          </div>
+          <blockquote>
+            Atmosfera je jako prijatna, jako su fini, pogotovo instruktorka Katarina,
+            uvek je smirena i ne stvara stres kandidatu.
+          </blockquote>
+          <cite>Hristina Ilić</cite>
+        </div>
+
+        <div class="recenzija">
+          <div class="stars" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="var(--accent)"><path d="M12 2l3 6.5 7 .9-5 4.8 1.2 7L12 17.8 5.8 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="var(--accent)"><path d="M12 2l3 6.5 7 .9-5 4.8 1.2 7L12 17.8 5.8 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="var(--accent)"><path d="M12 2l3 6.5 7 .9-5 4.8 1.2 7L12 17.8 5.8 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="var(--accent)"><path d="M12 2l3 6.5 7 .9-5 4.8 1.2 7L12 17.8 5.8 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="var(--accent)"><path d="M12 2l3 6.5 7 .9-5 4.8 1.2 7L12 17.8 5.8 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+          </div>
+          <blockquote>
+            Najbolja škola, predavač je odličan, objašnjava na primerima iz svakodnevnog života,
+            većina gradiva se pamti na času. Grupa je bila odlična i jako mi je žao što se
+            teorijska obuka završava.
+          </blockquote>
+          <cite>Sandra Krstić</cite>
+        </div>
+
+        <div class="recenzija">
+          <div class="stars" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="var(--accent)"><path d="M12 2l3 6.5 7 .9-5 4.8 1.2 7L12 17.8 5.8 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="var(--accent)"><path d="M12 2l3 6.5 7 .9-5 4.8 1.2 7L12 17.8 5.8 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="var(--accent)"><path d="M12 2l3 6.5 7 .9-5 4.8 1.2 7L12 17.8 5.8 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="var(--accent)"><path d="M12 2l3 6.5 7 .9-5 4.8 1.2 7L12 17.8 5.8 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="var(--accent)"><path d="M12 2l3 6.5 7 .9-5 4.8 1.2 7L12 17.8 5.8 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+          </div>
+          <blockquote>
+            Svakom bih preporučila ovu auto školu.
+          </blockquote>
+          <cite>Natalija Lukić</cite>
+        </div>
+
+        <div class="recenzija" style="display:flex;flex-direction:column;justify-content:center">
+          <h3>Ostavi i ti utisak</h3>
+          <p style="font-size:16px">
+            Ako si položio kod nas, napiši par rečenica na Google-u. Time nam najviše pomažeš.
+          </p>
+          <p style="margin:0">
+            <a href="https://search.google.com/local/reviews?placeid=ChIJh64HnPSHVkcRycdqVK1VMeM">
+              Pročitaj sve recenzije
+            </a>
+          </p>
+        </div>
+      </div>
+
+      <div class="cta-box" style="margin-top:72px">
+        <h2>Zauzmi mesto u sledećoj grupi</h2>
+        <p>
+          Ostaviš ime, broj telefona i kategoriju. Zovemo te isti dan i dogovaramo
+          instruktora, vozilo i termine.
+        </p>
+        <p style="margin-bottom:32px">
+          <a class="btn" href="upis.html">Rezerviši mesto u grupi</a>
+        </p>
+        <span class="btn-note">Ako ti je lakše telefonom, zovi 060 6 037 037.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer>
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <img src="slike/logo.png" alt="Auto škola Dule">
+          <p style="margin:0;font-size:15px">
+            Obuka vozača za svih osam kategorija, u Kruševcu i Varvarinu.
+          </p>
+        </div>
+        <div>
+          <h4>Stranice</h4>
+          <ul>
+            <li><a href="index.html">Početna</a></li>
+            <li><a href="index.html#o-nama">O nama</a></li>
+            <li><a href="index.html#kategorije">Kategorije</a></li>
+            <li><a href="tim.html">Naš tim</a></li>
+            <li><a href="cenovnik.html">Cenovnik</a></li>
+            <li><a href="upis.html">Upis</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Kruševac</h4>
+          <ul>
+            <li>Slobodana Jovanovića 6</li>
+            <li><a href="tel:+381606037037">060 6 037 037</a></li>
+            <li><a href="tel:+38137207262">037 207 262</a></li>
+            <li>pon - pet: 09-17h</li>
+            <li>subota: 09-14h</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Varvarin</h4>
+          <ul>
+            <li>Slobode 94</li>
+            <li><a href="tel:+381606037037">060 6 037 037</a></li>
+            <li><a href="mailto:autoskoladule@gmail.com">autoskoladule@gmail.com</a></li>
+            <li>pon - pet: 08-15h</li>
+            <li>subotom ne radimo</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>Auto škola Dule, Kruševac i Varvarin</div>
+        <div>
+          <a href="https://www.facebook.com/dule.autoskola/">Facebook</a> ·
+          <a href="https://www.instagram.com/autoskoladule/">Instagram</a> ·
+          <a href="https://www.youtube.com/channel/UC92BBUXjT8KW2FbSgrHSTdQ">YouTube</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="tema.js"></script>
+  <script src="meni.js"></script>
+  <script src="animacije.js"></script>
+
+</body>
+</html>
